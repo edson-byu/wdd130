@@ -1,23 +1,80 @@
-<section>
-            <h2>A aventura está te esperando!</h2>
-            <figure>
-                <img src="imagens/rafting1.jpg" alt="Salto do Rio Negro">
-                <figcaption>Salto do Rio Negro</figcaption>
-            </figure>
-            <figure>
-                <img src="imagens/rafting2.jpg" alt="Corredeira do Rio Paranapanema">
-                <figcaption>Corredeira do Rio Paranapanema</figcaption>
-            </figure>
-            <figure>
-                <img src="imagens/rafting3.jpg" alt="Corredeira do Rio Jacaré">
-                <figcaption>Corredeira do Rio Jacaré</figcaption>
-            </figure>
-            <figure>
-                <img src="imagens/rafting4.jpg" alt="Queda das Águas Claras">
-                <figcaption>Queda das Águas Claras</figcaption>
-            </figure>
-            <figure>
-                <img src="imagens/rafting5.jpg" alt="Desfiladeiro Radical">
-                <figcaption>Desfiladeiro Radical</figcaption>
-            </figure>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Inicial - Aventuras nas Corredeiras</title>
+    <meta name="description" content="Descubra roteiros de rafting com segurança e adrenalina na Aventuras nas Corredeiras, conheça nossos passeios e assine a newsletter.">
+    <meta name="author" content="Édson Silva dos Passos">
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/logorafting.png" alt="Logotipo da Empresa de Rafting">
+        <nav>
+            <a href="index.html">Página Inicial</a>
+            <a href="sobre.html">Sobre Nós</a>
+            <a href="passeios.html">Passeios</a>
+            <a href="contato.html">Fale Conosco</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="inicio-hero">
+            <img src="imagens/hero-rafting.jpg" alt="Equipe praticando rafting em corredeiras de rio cercado por natureza">
+            <div class="inicio-hero-caixa">
+                <h1>Aventuras nas Corredeiras</h1>
+                <p>Descidas emocionantes com guias certificados, equipamentos completos e total segurança.</p>
+                <a href="passeios.html" class="cta-botao">Explorar Passeios</a>
+            </div>
         </section>
+
+        <section class="inicio-grade">
+            <article class="cartao-destaque">
+                <img src="imagens/rafting1.jpg" alt="Bote de rafting enfrentando águas agitadas com equipe alinhada">
+                <h2>Nosso Propósito</h2>
+                <p>Conectamos aventureiros à natureza por meio de expedições fluviais planejadas com rigor técnico, respeito ambiental e acompanhamento de especialistas.</p>
+            </article>
+
+            <article class="cartao-destaque">
+                <img src="imagens/rafting2.jpg" alt="Grupo de aventureiros sorrindo após descida de rafting">
+                <h2>O Que Oferecemos</h2>
+                <p>Oferecemos roteiros para iniciantes, famílias e grupos em busca de maior intensidade, com coletes, capacetes, remos e briefing de segurança incluídos.</p>
+            </article>
+        </section>
+
+        <section class="newsletter-secao">
+            <h2>Receba Novidades da Temporada</h2>
+            <p>Cadastre-se para receber datas de expedições, condições do rio e promoções especiais.</p>
+            <form action="#" method="post" class="newsletter-form">
+                <div class="campo-newsletter">
+                    <label for="news-nome">Nome</label>
+                    <input type="text" id="news-nome" name="news_nome" placeholder="Seu nome completo" required>
+                </div>
+
+                <div class="campo-newsletter">
+                    <label for="news-email">E-mail</label>
+                    <input type="email" id="news-email" name="news_email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <button type="submit" class="btn-enviar">Assinar Newsletter</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Aventuras nas Corredeiras - Édson Silva dos Passos</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com">
+                <img src="imagens/facebook.svg" alt="Facebook da Aventuras nas Corredeiras">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="imagens/linkedin.svg" alt="LinkedIn da Aventuras nas Corredeiras">
+            </a>
+            <a href="https://instagram.com">
+                <img src="imagens/instagram.svg" alt="Instagram da Aventuras nas Corredeiras">
+            </a>
+        </nav>
+    </footer>
+</body>
+</html>

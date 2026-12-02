@@ -17,6 +17,7 @@ body {
     font-family: var(--paragraph-font);
     background-color: var(--accent2-color);
     color: var(--accent1-color);
+    line-height: 1.5;
 }
 
 header {
@@ -37,6 +38,7 @@ nav {
     display: flex;
     justify-content: flex-end;
     gap: 2rem;
+    flex-wrap: wrap;
 }
 
 nav a {
@@ -47,91 +49,240 @@ nav a {
     padding: 0.5rem;
 }
 
-.hero {
-    position: relative;
-    text-align: center;
-    color: var(--accent1-color);
+nav a:hover {
+    text-decoration: underline;
 }
 
-.hero img {
+/* Página Inicial - Hero e CTA */
+.inicio-hero {
+    position: relative;
     width: 100%;
-    height: 400px;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.inicio-hero img {
+    width: 100%;
+    height: 440px;
     object-fit: cover;
     display: block;
 }
 
-.hero h1 {
+.inicio-hero-caixa {
     position: absolute;
-    top: 20px;
+    top: 50%;
     left: 50%;
-    transform: translateX(-50%);
-    background-color: var(--primary-color);
+    transform: translate(-50%, -50%);
+    background-color: rgba(31, 41, 51, 0.88);
     color: var(--secondary-color);
-    padding: 0.5rem 2rem;
-    border-radius: 4px;
-    font-family: var(--heading-font);
-}
-
-.hero article {
-    position: absolute;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    background-color: var(--primary-color);
-    color: var(--secondary-color);
-    padding: 1rem;
-    border-radius: 4px;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    max-width: 800px;
+    padding: 1.75rem 2rem;
+    border-radius: 6px;
+    text-align: center;
+    max-width: 680px;
     width: 90%;
 }
 
-.hero article img {
-    width: 100px;
-    height: 80px;
-    object-fit: cover;
-}
-
-main section {
-    padding: 2rem;
-    margin: 1rem auto;
-    max-width: 1000px;
-}
-
-main section:nth-of-type(2) {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: center;
-    gap: 1.5rem;
-}
-
-main section:nth-of-type(2) h2 {
-    width: 100%;
-    text-align: center;
+.inicio-hero-caixa h1 {
     font-family: var(--heading-font);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary-color);
 }
 
-main section:nth-of-type(2) figure {
-    text-align: center;
-    max-width: 160px;
+.inicio-hero-caixa p {
+    margin-bottom: 1.25rem;
+    color: var(--secondary-color);
 }
 
-main section:nth-of-type(2) img {
+.cta-botao {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    border: 2px solid var(--secondary-color);
+}
+
+.cta-botao:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Página Inicial - Grade CSS */
+.inicio-grade {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.cartao-destaque {
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 1.25rem;
+}
+
+.cartao-destaque img {
     width: 100%;
-    height: 110px;
+    height: 200px;
     object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.85rem;
+    display: block;
+}
+
+.cartao-destaque h2 {
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+    margin-bottom: 0.5rem;
+}
+
+/* Newsletter */
+.newsletter-secao {
+    max-width: 1000px;
+    margin: 2rem auto 2.5rem;
+    padding: 1.75rem;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
     border-radius: 4px;
 }
 
-main section:nth-of-type(2) figcaption {
-    font-size: 0.9rem;
-    margin-top: 0.4rem;
+.newsletter-secao h2 {
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+    margin-bottom: 0.4rem;
+}
+
+.newsletter-secao p {
+    margin-bottom: 1.25rem;
     color: var(--accent1-color);
 }
 
+.newsletter-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr auto;
+    gap: 1rem;
+    align-items: end;
+}
+
+.campo-newsletter {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+}
+
+.campo-newsletter label {
+    font-weight: bold;
+    color: var(--accent1-color);
+}
+
+.campo-newsletter input {
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: var(--accent1-color);
+    background-color: var(--secondary-color);
+}
+
+/* Página de Passeios */
+.passeios-topo {
+    max-width: 1000px;
+    margin: 2rem auto 1.5rem;
+    padding: 1.75rem;
+    text-align: center;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+}
+
+.passeios-topo h1 {
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+    margin-bottom: 0.6rem;
+}
+
+.passeios-topo p {
+    max-width: 720px;
+    margin: 0 auto 1.25rem;
+    color: var(--accent1-color);
+}
+
+.passeios-grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 1.5rem auto 2rem;
+    padding: 0 1.5rem;
+}
+
+.passeio-card {
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    padding: 1.15rem;
+}
+
+.passeio-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 0.75rem;
+    display: block;
+}
+
+.passeio-card h2 {
+    font-family: var(--heading-font);
+    font-size: 1.2rem;
+    color: var(--accent1-color);
+    margin-bottom: 0.5rem;
+}
+
+.tabela-secao {
+    max-width: 1000px;
+    margin: 1.5rem auto 2.5rem;
+    padding: 1.5rem;
+    background-color: var(--secondary-color);
+    border: 1px solid var(--primary-color);
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+.tabela-secao h2 {
+    font-family: var(--heading-font);
+    color: var(--accent1-color);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.tabela-passeios {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+    border: 1px solid var(--primary-color);
+    padding: 0.75rem;
+    text-align: left;
+    color: var(--accent1-color);
+}
+
+.tabela-passeios thead th {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+/* Página Fale Conosco (S05) */
 .contato-cabecalho {
     text-align: center;
     padding: 1.5rem 1rem 0.5rem;
@@ -224,7 +375,6 @@ main section:nth-of-type(2) figcaption {
 }
 
 .btn-enviar {
-    align-self: stretch;
     background-color: var(--primary-color);
     color: var(--secondary-color);
     border: 2px solid var(--primary-color);
@@ -233,6 +383,11 @@ main section:nth-of-type(2) figcaption {
     font-size: 1rem;
     font-weight: bold;
     cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: var(--accent1-color);
+    border-color: var(--accent1-color);
 }
 
 .equipe-secao {
@@ -276,6 +431,7 @@ main section:nth-of-type(2) figcaption {
     color: var(--accent1-color);
 }
 
+/* Rodapé */
 footer {
     display: flex;
     justify-content: space-between;
@@ -284,6 +440,8 @@ footer {
     color: var(--secondary-color);
     padding: 1.5rem 2rem;
     margin-top: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
 }
 
 footer p {
@@ -300,12 +458,27 @@ footer nav.redes-sociais img {
     height: 24px;
 }
 
+@media (max-width: 820px) {
+    .passeios-grade {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-form {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (max-width: 768px) {
+    .inicio-grade,
     .contato-grade {
         grid-template-columns: 1fr;
     }
 
     .linha-campo {
         grid-template-columns: 1fr;
+    }
+
+    .inicio-hero-caixa h1 {
+        font-size: 1.5rem;
     }
 }
